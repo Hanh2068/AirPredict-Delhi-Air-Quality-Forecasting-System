@@ -5,7 +5,7 @@ Overview
 AirPredict is a deep learning-based system for forecasting ground-level ozone (O₃) and nitrogen dioxide (NO₂) concentrations in Delhi.
 It uses an ensemble of LSTM, GRU, and Transformer models trained on meteorological and pollutant time-series data.
 The system features a Streamlit dashboard for real-time forecasts, AQI classification, and visualization.
-
+This is an updated version 
 
 
 Features
